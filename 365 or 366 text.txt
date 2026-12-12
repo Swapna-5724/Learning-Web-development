@@ -1,0 +1,9 @@
+ls
+cd..
+cd Bootstrap_Demo
+ls
+nodemon index.js
+mkdir public
+ls
+mkdir public/css public/js
+ls

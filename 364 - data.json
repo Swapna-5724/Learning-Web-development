@@ -1,0 +1,53 @@
+{
+    "soccer": {
+        "name" : "Soccer",
+        "subscribers" : 800000,
+        "discription" : "The football subreddit. News, results and discussion"
+        "posts": [
+            {
+                "title": "Marten de Roon to make pizza for more than 1,000 per person.",
+                "author": "joeextreme"
+            },
+            {
+                "title": "Stephan Lichtsteiner has retired from professional",
+                "author": "old person"
+            },
+            {
+                "title": "OFFICIAL: Dani parejo signs for Villareal.",
+                "author": "joeextreme"
+            }
+        ]
+    },
+    "chickens": {
+        "name": "Chickens",
+        "subscriptions": 23956,
+        "description": "A place to post your photos, videos and questions about chickens.",
+        "posts": [
+            {
+                "title": "Naughty chciken his under a shed for 3 weeks and ca............",
+                "author": "joeextreme",
+                "tmg": "https://preview.redd.it/sja35au7whd51.jpg?width=64&c"
+            },
+            {
+                "title": "Had to kill my first chciken today. Does it get any..........",
+                "author": "sad boi"
+            },
+            {
+                "title": "My five year old chicken set and hatched one baby.",
+                "author": "tammythetier",
+                "imag": "https:/.preview.redd.it/lervkuis3me51.jpg?width=640&c"
+            }
+        ]
+    },
+    "mightyharvest": {
+        "name": "Mighty Harvest",
+        "subscribers": 44002,
+        "description": "Feeding many villages and village idiots for 10s of............"
+        "posts": [
+            {
+                "title": "My first meyer lemon ripened today. Im so proud of.........",
+                "author": 
+            }
+        ]
+    }
+}
